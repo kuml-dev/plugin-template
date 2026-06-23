@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "com.example.my-renderer-plugin",
+  "name": "My Renderer Plugin",
+  "version": "1.0.0",
+  "kumlVersionRange": ">=0.16.0",
+  "extensions": [
+    {
+      "category": "renderer",
+      "implementation": "com.example.plugin.renderer.MyRendererPlugin",
+      "id": "my-renderer-plugin-renderer"
+    }
+  ],
+  "permissions": [],
+  "maintainer": "Your Name <your@email.com>",
+  "homepage": "https://github.com/your-org/my-renderer-plugin",
+  "licenseSpdx": "Apache-2.0"
+}

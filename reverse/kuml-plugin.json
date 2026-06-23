@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "com.example.my-reverse-plugin",
+  "name": "My Reverse Plugin",
+  "version": "1.0.0",
+  "kumlVersionRange": ">=0.16.0",
+  "extensions": [
+    {
+      "category": "reverse",
+      "implementation": "com.example.plugin.reverse.MyReversePlugin",
+      "id": "my-reverse-plugin-reverse"
+    }
+  ],
+  "permissions": ["fs.read"],
+  "maintainer": "Your Name <your@email.com>",
+  "homepage": "https://github.com/your-org/my-reverse-plugin",
+  "licenseSpdx": "Apache-2.0"
+}
